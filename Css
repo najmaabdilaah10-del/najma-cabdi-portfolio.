@@ -1,0 +1,21 @@
+
+// Display current year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// Contact form
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+
+    document.getElementById("formMessage").textContent =
+        "Thank you, " + name + "! Your message is ready.";
+
+    contactForm.reset();
+});
+
+// Welcome message
+console.log("Welcome to Najma's Portfolio!");
